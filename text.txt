@@ -1,0 +1,5 @@
+index.html
+pic1.jpg
+pic2.jpg
+pic3.jpg
+music.mp3   (soft romantic instrumental)
